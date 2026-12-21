@@ -45,3 +45,11 @@ figcaption { font-size: 0.95rem; color: var(--muted); font-style: italic; margin
 
 /* Notes for Dave to answer before publishing; remove once filled in */
 .check { background: #fff3c4; color: #5a4300; border-left: 4px solid #e0b100; padding: 0.5rem 0.75rem; font-size: 1rem; border-radius: 4px; }
+
+/* Photos with labelled pointers drawn on top */
+.labelled { position: relative; }
+.labelled svg { position: absolute; left: 0; top: 0; width: 100%; height: auto; aspect-ratio: 4 / 3; pointer-events: none; }
+.labelled .tag { fill: #ffffff; stroke: #ffd23f; stroke-width: 4; }
+.labelled text { font-family: Georgia, "Times New Roman", serif; font-size: 26px; font-weight: bold; fill: #23333a; }
+.labelled .pointer { stroke: #ffd23f; stroke-width: 6; stroke-linecap: round; }
+.labelled .pointer-shadow { stroke: #23333a; stroke-width: 10; stroke-linecap: round; }
