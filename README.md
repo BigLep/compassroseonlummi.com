@@ -5,7 +5,7 @@
 
 The rest of this README describes the original site.
 
-The website for Compass Rose on Lummi, built by Dave Loeppky ([davidloeppky](https://github.com/davidloeppky)) with Claude. Published at https://compassroseonlummi.com. Its sister site is [searenityonlummi.com](https://github.com/BigLep/searenityonlummi.com).
+The website for Compass Rose on Lummi, built by Dave Loeppky ([davidloeppky](https://github.com/davidloeppky)) with Claude. The pages at https://compassroseonlummi.com now redirect to https://lummi.loeppky.com/compass-rose/; the original pages are in this repo's git history. Its sister site is [searenityonlummi.com](https://github.com/BigLep/searenityonlummi.com).
 
 - New here, Dave? Start with [docs/getting-started-202612.md](docs/getting-started-202612.md).
 - How coding agents (Claude, Codex, others) should work in this repo: [AGENTS.md](AGENTS.md).
